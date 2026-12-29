@@ -13,7 +13,7 @@ export const profile = {
   ],
   location: "Guaymallén, Mendoza, Argentina",
   locationShort: "Mendoza, Argentina",
-  email: "jrcapri@gmail.com",
+  email: "tendencyproductora@gmail.com",
   phone: "+54 9 261 500 6156",
   phoneHref: "tel:+5492615006156",
   whatsapp: "https://wa.me/5492615006156",

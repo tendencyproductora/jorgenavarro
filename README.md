@@ -89,7 +89,7 @@ Con el sitio disponible en local:
 npm run generate:cv
 ```
 
-El archivo se guarda en `public/cv-jorge-navarro.pdf`.
+El CV descargable del sitio es `public/cv-jorge-navarro.pdf`. El script `generate:cv` arma una versión de prueba en `reports/`.
 
 ## Configurar el dominio
 

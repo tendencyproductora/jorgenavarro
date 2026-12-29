@@ -23,8 +23,8 @@ export default function ContactPage() {
             Estoy disponible para colaborar con agencias, empresas y equipos que necesiten
             desarrollar, mejorar o mantener sus soluciones web.
           </p>
-          <div className="mt-10 grid gap-4 sm:grid-cols-2">
-            <a href={`mailto:${profile.email}`} className="border border-line p-6">
+          <div className="mt-10 grid gap-4">
+            <a href={`mailto:${profile.email}`} className="min-w-0 border border-line p-6">
               <p className="text-xs font-bold uppercase tracking-[0.16em] text-accent">
                 Correo electrónico
               </p>
@@ -34,7 +34,7 @@ export default function ContactPage() {
               href={whatsappUrl(profile.whatsappMessages.default)}
               target="_blank"
               rel="noopener noreferrer"
-              className="border border-line p-6"
+              className="min-w-0 border border-line p-6"
             >
               <p className="text-xs font-bold uppercase tracking-[0.16em] text-accent">WhatsApp</p>
               <p className="mt-3 text-xl font-extrabold">{profile.phone}</p>

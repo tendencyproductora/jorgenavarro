@@ -4,7 +4,7 @@ import path from "node:path";
 import { chromium } from "playwright";
 
 const ROOT = process.cwd();
-const OUT = path.join(ROOT, "public/cv-jorge-navarro.pdf");
+const OUT = path.join(ROOT, "reports/cv-jorge-navarro-generated.pdf");
 const URL = process.env.CV_URL || "http://localhost:3000/cv";
 
 async function waitForServer(url, attempts = 40) {
@@ -33,6 +33,7 @@ async function main() {
     if (!up) throw new Error("No se pudo iniciar el servidor para generar el CV.");
   }
 
+  fs.mkdirSync(path.dirname(OUT), { recursive: true });
   const browser = await chromium.launch({ headless: true });
   const page = await browser.newPage();
   await page.goto(URL, { waitUntil: "networkidle", timeout: 60000 });
