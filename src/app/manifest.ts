@@ -13,9 +13,14 @@ export default function manifest(): MetadataRoute.Manifest {
     lang: "es-AR",
     icons: [
       {
-        src: "/images/jn-monogram.svg",
-        sizes: "any",
-        type: "image/svg+xml",
+        src: "/images/jn-icon-192.png",
+        sizes: "192x192",
+        type: "image/png",
+      },
+      {
+        src: "/images/jn-icon-512.png",
+        sizes: "512x512",
+        type: "image/png",
       },
     ],
   };

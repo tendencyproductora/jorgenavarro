@@ -38,9 +38,6 @@ export const metadata: Metadata = {
   applicationName: profile.name,
   authors: [{ name: profile.name }],
   manifest: "/manifest.webmanifest",
-  icons: {
-    icon: "/images/jn-monogram.svg",
-  },
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
